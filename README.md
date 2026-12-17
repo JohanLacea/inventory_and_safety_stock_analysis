@@ -76,8 +76,6 @@ The estimates differ because quantity variation and average lead time differ acr
 
 The results reflect the documented cleaning decisions, including treating negative quantities as sign-entry errors. That assumption would need confirmation before using the estimates operationally.
 
-The calculation uses variation in individual transaction quantities and lead times measured in days. Operational use would also require confirming that the demand time basis matches the lead-time units.
-
 ## Optional Extension
 
 The notebook also uses observed quantity percentiles to calculate alternative inventory buffers. This provides another way to examine the quantity distribution alongside the normal-distribution method.
@@ -94,14 +92,6 @@ The notebook also uses observed quantity percentiles to calculate alternative in
 [View the analysis notebook](safety_stock_analysis/notebooks/inventory_and_safety_stock_analysis.ipynb)
 
 [Browse the supporting data](safety_stock_analysis/data/)
-
-## Running the Analysis
-
-Open the notebook in VS Code with Python and Jupyter support. The notebook uses pandas and SciPy.
-
-Keep the existing folder structure so the notebook can locate its data through the relative file paths. Restart the kernel and run all cells from top to bottom to reproduce the results.
-
-Supporting references are included in the notebook.
 
 ## Professional Portfolio
 
