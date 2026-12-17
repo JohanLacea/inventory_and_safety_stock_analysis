@@ -99,3 +99,7 @@ The notebook also uses observed quantity percentiles to calculate alternative in
 
 [Visit my professional portfolio](https://johanlacea.github.io/)
 
+[View how I created my e-portfolio](https://johanlacea.github.io/building-my-eportfolio/)
+
+[Transportation Cost Analysis](https://johanlacea.github.io/transportation_cost_analysis/)
+
